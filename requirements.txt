@@ -1,0 +1,5 @@
+streamlit>=1.30
+markdown>=3.5
+python-docx>=1.1
+reportlab>=4.0
+python-pptx>=1.0
